@@ -48,18 +48,18 @@ require_once 'PHP-CSS-Parser/lib/Sabberworm/CSS/Parsing/OutputException.php';
 require_once 'PHP-CSS-Parser/lib/Sabberworm/CSS/Parsing/UnexpectedTokenException.php';
 
 // Files of PHP autoprefixer
-require_once '../lib/Padaliyajay/PHPAutoprefixer/autoprefixer.php';
+require_once 'padaliyajay/php-autoprefixer/src/autoprefixer.php';
 
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Vendor.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Vendor/Vendor.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Vendor/IE.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Vendor/Mozilla.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Vendor/Webkit.php';
+require_once 'padaliyajay/php-autoprefixer/src/Vendor.php';
+require_once 'padaliyajay/php-autoprefixer/src/Vendor/Vendor.php';
+require_once 'padaliyajay/php-autoprefixer/src/Vendor/IE.php';
+require_once 'padaliyajay/php-autoprefixer/src/Vendor/Mozilla.php';
+require_once 'padaliyajay/php-autoprefixer/src/Vendor/Webkit.php';
 
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Parse/Property.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Parse/Rule.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Parse/Selector.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Compile/AtRule.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Compile/RuleSet.php';
-require_once '../lib/Padaliyajay/PHPAutoprefixer/Compile/DeclarationBlock.php';
+require_once 'padaliyajay/php-autoprefixer/src/Parse/Property.php';
+require_once 'padaliyajay/php-autoprefixer/src/Parse/Rule.php';
+require_once 'padaliyajay/php-autoprefixer/src/Parse/Selector.php';
+require_once 'padaliyajay/php-autoprefixer/src/Compile/AtRule.php';
+require_once 'padaliyajay/php-autoprefixer/src/Compile/RuleSet.php';
+require_once 'padaliyajay/php-autoprefixer/src/Compile/DeclarationBlock.php';
 ```
